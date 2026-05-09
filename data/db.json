@@ -1,0 +1,24 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Vanilla Bean",
+      "description": "Medium roast, nutty flavor",
+      "origin": "Columbia",
+      "price": "13.00"
+    },
+    {
+      "name": "Mocha",
+      "price": "7.00",
+      "description": "Chocolate flavored coffee",
+      "id": 4
+    },
+    {
+      "id": 1778321581743,
+      "name": "Chai Tea",
+      "description": "Its just Tea tea",
+      "origin": "India",
+      "price": "16.00"
+    }
+  ]
+}
